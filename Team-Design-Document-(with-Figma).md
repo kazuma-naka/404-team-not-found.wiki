@@ -1,8 +1,8 @@
 # Team Design Document (with Figma)
 
 **Course:** CSSD1161 — Communication & Teamwork in Software Development  
-**Team:** _Team Name_ • **Repo:** _GitHub URL_ • **Term:** _e.g., Fall 2025_  
-**Version:** _0.1 (Draft)_ • **Last Updated:** 2025-08-31
+**Team:** 404 Team Not Found • **Repo:** https://github.com/kazuma-naka/404-team-not-found.git • **Term:** Fall 2025  
+**Version:** _0.1 (Draft)_ • **Last Updated:** 2025-10-07
 
 ---
 
