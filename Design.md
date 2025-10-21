@@ -18,12 +18,12 @@ Save tasks and time for each course. Add a simple calendar view and a clean “A
 | US-08 | As a student, I can use the app offline on desktop. | The app starts without internet; data is stored in `task_manager.db`. |
 
 ### Decisions (if any)
-- Add calendar as a simple month grid (no external API) — owner: Kazuma, date: 2025‑10‑21
-- Keep due date optional but validate ISO when present — owner: Kazuma, date: 2025‑10‑21
+- Add calendar as a simple month grid (no external API)
+- Keep due date optional but validate ISO when present
 
 ### Next Steps
-- [ ] Build calendar UI skeleton (month header, weekday row, 6×7 grid) — owner: Kazuma, due: 2025‑10‑24
-- [ ] Integrate tasks-by-date query and day click modal — owner: Kazuma, due: 2025‑10‑26
+- [ ] Build calendar UI skeleton (month header, weekday row, 6×7 grid)
+- [ ] Integrate tasks-by-date query and day click modal
 
 ---
 
