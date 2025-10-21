@@ -122,8 +122,8 @@ Design the calendar and the add task page data interactions.
   ```
 
 ### Next Steps
-- [ ] Implement month-range query and caching in memory for the visible month — owner: Kazuma, due: 2025‑10‑24
-- [ ] Add `idx_task_due_date` index after table creation — owner: Kazuma, due: 2025‑10‑23
+- [ ] Implement month-range query and caching in memory for the visible month
+- [ ] Add `idx_task_due_date` index after table creation
 
 ---
 
