@@ -63,12 +63,12 @@ App (ttk.Window)
 - A **Toggle** button in `TaskManagerFrame` switches between `PanedWindow` (list+details) and `CalendarPane`.
 
 ### Decisions (if any)
-- Implement CalendarPane without 3rd‑party calendar libs — owner: Kazuma, date: 2025‑10‑21
-- Use existing `Querybox` for Add Task, fallback to custom Toplevel if multi-field UX needed — owner: Kazuma, date: 2025‑10‑21
+- Implement CalendarPane without 3rd‑party calendar libs
+- Use existing `Querybox` for Add Task, fallback to custom Toplevel if multi-field UX needed
 
 ### Next Steps
-- [ ] Add **Calendar** button in TaskManagerFrame top bar to show/hide CalendarPane — owner: Kazuma, due: 2025‑10‑23
-- [ ] Build Day Modal with task list + Add Task — owner: Kazuma, due: 2025‑10‑26
+- [ ] Add **Calendar** button in TaskManagerFrame top bar to show/hide CalendarPane
+- [ ] Build Day Modal with task list + Add Task
 
 ---
 
@@ -111,8 +111,8 @@ Design the calendar and the add task page data interactions.
 - Day Modal lists all tasks with course name → clicking opens edit in DetailsPane.
 
 ### Decisions (if any)
-- Keep due_date as TEXT in ISO format to avoid timezone complexity — owner: Kazuma, date: 2025‑10‑21
-- Add indices for performance on lookups — owner: Kazuma, date: 2025‑10‑21
+- Keep due_date as TEXT in ISO format to avoid timezone complexity
+- Add indices for performance on lookups
   ```sql
   CREATE INDEX IF NOT EXISTS idx_course_user ON COURSE(user_id);
   CREATE INDEX IF NOT EXISTS idx_task_course ON TASK(course_id);
@@ -136,10 +136,7 @@ Can only be accessed on desktop.
 - Single‑user per machine (session file), no multi-account concurrency.
 - No cloud sync/backups by default.
 
-### Decisions (if any)
-- Stay offline/local for v0.x; revisit sync in v1.0 — owner: Kazuma, date: 2025‑10‑21
-
 ### Next Steps
-- [ ] Add “Export to CSV” for manual backup — owner: Kazuma, due: 2025‑10‑28
-- [ ] Document recovery/reset steps in README — owner: Kazuma, due: 2025‑10‑22
+- [ ]
+- [ ] 
 
