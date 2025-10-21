@@ -24,6 +24,8 @@ Save tasks and time for each course. Add a simple calendar view and a clean “A
 ### Next Steps
 - [ ] Build calendar UI skeleton (month header, weekday row, 6×7 grid)
 - [ ] Integrate tasks-by-date query and day click modal
+- [ ] Light and Dark Theme
+- [ ] Tags to categorize tasks.
 
 ---
 
