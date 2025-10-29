@@ -5,4 +5,5 @@
      - [Data & Content](./Design#data--content)
      - [Risks & Constraints](./Design#risks--constraints)
 - [Working Agreements](https://github.com/kazuma-naka/404-team-not-found/wiki/Working-Agreements)
+- [Project Update](https://github.com/kazuma-naka/404-team-not-found/wiki/Project-Update)
 - [[Proposal]] 
