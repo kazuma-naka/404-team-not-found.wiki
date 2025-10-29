@@ -3,8 +3,8 @@
 This page is auto-generated from `docs/`.
 
 ## Top-level
-- [[project-update|Project Update Template — CSSD1161]]
-- [[working-agreement|Working Agreements]]
+- [[project-update|project-update]]
+- [[working-agreement|working-agreement]]
 
 ## design
 - [[design/Architecture|Architecture]]
@@ -12,6 +12,6 @@ This page is auto-generated from `docs/`.
 - [[design/Risk-Constraints|Risks and Constraints]]
 - [[design/user-stories|User Stories]]
 
-## readme-histroy
-- [[readme-histroy/README1|404-team-not-found]]
+## readme-history
+- [[readme-history/README1|README1]]
 
