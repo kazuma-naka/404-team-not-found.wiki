@@ -10,7 +10,7 @@
 
 - **Team name:** **404 team not found**
 - **Project title:** **Task Manager**
-- **Members (names & emails):** **Kazuma (kazuma17@my.yorku.ca), Chloe, Teniola, Katie**
+- **Members (names & emails):** **Kazuma (kazuma17@my.yorku.ca), Chloe (cab001@my.yorku.ca), Teniola, Katie**
 - **Update #:** 1   |   **Date:** **2025-10-29** (YYYY-MM-DD)
 
 ---
