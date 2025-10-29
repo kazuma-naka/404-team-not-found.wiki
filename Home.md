@@ -3,7 +3,7 @@
 This page is auto-generated from `docs/`.
 
 ## Top-level
-- [[project-update|project-update]
+- [[project-update|project-update]]
 - [[working-agreement|working-agreement]]
 
 ## design
