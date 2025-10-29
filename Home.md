@@ -3,7 +3,7 @@
 This page is auto-generated from `docs/`.
 
 ## Top-level
-- [[project-update|Project Update Template — CSSD1161]]
+- [[project-update|project-update]
 - [[working-agreement|working-agreement]]
 
 ## design
@@ -13,5 +13,6 @@ This page is auto-generated from `docs/`.
 - [[design/user-stories|User Stories]]
 
 ## readme-history
-- [[readme-history/README1|404-team-not-found]]
+- [[readme-history/README1|404-team-not-found
+]]
 
