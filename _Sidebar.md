@@ -1,8 +1,8 @@
 - [[Home]]
 - [[Design]]
- - [User Stories & Acceptance](./Design#user-stories--acceptance)
- - [Architecture & Components](./Design#architecture--components)
- - [Data & Content](./Design#data--content)
- - [Risks & Constraints](./Design#risks--constraints)
+     - [User Stories & Acceptance](./Design#user-stories--acceptance)
+     - [Architecture & Components](./Design#architecture--components)
+     - [Data & Content](./Design#data--content)
+     - [Risks & Constraints](./Design#risks--constraints)
 - [Working Agreements](https://github.com/kazuma-naka/404-team-not-found/wiki/Working-Agreements)
 - [[Proposal]] 
