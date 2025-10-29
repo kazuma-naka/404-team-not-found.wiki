@@ -1,68 +1,17 @@
-# Project Update Template — CSSD1161
+# Project Docs
 
-**Instructions:** Fill one copy of this document each week or maintain a running copy and update the Week sections below. Keep links accessible to the TA (public repo or add as collaborator).
+This page is auto-generated from `docs/`.
 
----
+## Top-level
+- [Project Update Template — CSSD1161](./project-update.md)
+- [Working Agreements](./working-agreement.md)
 
-## Cover Info
+## design
+- [Architecture](./design/Architecture.md)
+- [Data content](./design/Data-content.md)
+- [Risks and Constraints](./design/Risk-Constraints.md)
+- [User Stories](./design/user-stories.md)
 
-- **Team name:** **404 team not found**
-- **Project title:** **Task Manager**
-- **Members (names & emails):** **Kazuma (kazuma17@my.yorku.ca), Chloe, Teniola, Katie**
-- **Update #:** 1   |   **Date:** **2025-10-29** (YYYY-MM-DD)
+## readme-histroy
+- [404-team-not-found](./readme-histroy/README1.md)
 
----
-
-## Topic — **Update Week 7**
-
-### At‑a‑glance
-
-| Overall status     | % complete (this week) | Top risk (one line) | Ask for TA/instructor |
-| ------------------ | ---------------------- | ------------------- | --------------------- |
-| On track / At risk | 10%                    |                     |                       |
-
-### What we shipped/completed this week
-
-- Finalize database scheme.
-- Create demo app to confirm libraries.
-- Update README to add instruction for setup.
-
-### Evidence & Links (paste URLs)
-
-- https://github.com/kazuma-naka/404-team-not-found/issues/15
-- https://github.com/kazuma-naka/task_manager_prototype
-- https://github.com/kazuma-naka/404-team-not-found/pull/34
-
-### Decisions made (owner, date)
-
--
--
--
-
-### Challenges & risks (severity, mitigation)
-
--
--
--
-
-### Plan for next week (task → owner → due date)
-
-- Create tables with `sqlite3` and set it up in `app.py`
-- Implement `Session & Login` and UI
-
-## Optional Self‑Evaluation (per week)
-
-| Week | What went well                    | What was hard | One concrete improvement |
-| ---- | --------------------------------- | ------------- | ------------------------ |
-| 7    | Setup tkinter and show GUI window | N/A           | N/A                      |
-| 8    | …                                 | …             | …                        |
-| 9    | …                                 | …             | …                        |
-
----
-
-## Submission Block (paste into LMS)
-
-- Repo (main): **https://github.com/kazuma-naka/404-team-not-found.git**
-- Wiki Home: **https://github.com/kazuma-naka/404-team-not-found/wiki**
-- This document (uploaded)
-- Any notes for TA:
