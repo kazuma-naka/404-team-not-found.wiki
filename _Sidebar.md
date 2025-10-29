@@ -1,10 +1,10 @@
 - [[Home]]
-- [Project Update Template — CSSD1161](./project-update.md)
-- [Working Agreements](./working-agreement.md)
+- [[project-update|Project Update Template — CSSD1161]]
+- [[working-agreement|Working Agreements]]
 - design
-  - [Architecture](./design/Architecture.md)
-  - [Data content](./design/Data-content.md)
-  - [Risks and Constraints](./design/Risk-Constraints.md)
-  - [User Stories](./design/user-stories.md)
+  - [[design/Architecture|Architecture]]
+  - [[design/Data-content|Data content]]
+  - [[design/Risk-Constraints|Risks and Constraints]]
+  - [[design/user-stories|User Stories]]
 - readme-histroy
-  - [404-team-not-found](./readme-histroy/README1.md)
+  - [[readme-histroy/README1|404-team-not-found]]
