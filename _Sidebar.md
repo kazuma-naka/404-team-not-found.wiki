@@ -1,10 +1,10 @@
-- [Home](https://github.com/kazuma-naka/404-team-not-found/wiki/Home)
-- [Project Update Template — CSSD1161](https://github.com/kazuma-naka/404-team-not-found/wiki/project-update)
-- [working-agreement](https://github.com/kazuma-naka/404-team-not-found/wiki/working-agreement)
+- [[Home]]
+- [[project-update|Project Update Template — CSSD1161]]
+- [[working-agreement|working-agreement]]
 - design
-  - [Architecture](https://github.com/kazuma-naka/404-team-not-found/wiki/design/Architecture)
-  - [Data content](https://github.com/kazuma-naka/404-team-not-found/wiki/design/Data-content)
-  - [Risks and Constraints](https://github.com/kazuma-naka/404-team-not-found/wiki/design/Risk-Constraints)
-  - [User Stories](https://github.com/kazuma-naka/404-team-not-found/wiki/design/user-stories)
+  - [[design/Architecture|Architecture]]
+  - [[design/Data-content|Data content]]
+  - [[design/Risk-Constraints|Risks and Constraints]]
+  - [[design/user-stories|User Stories]]
 - readme-history
-  - [404-team-not-found](https://github.com/kazuma-naka/404-team-not-found/wiki/readme-history/README1)
+  - [[readme-history/README1|404-team-not-found]]
