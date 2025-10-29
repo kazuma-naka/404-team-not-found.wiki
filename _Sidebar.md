@@ -1,9 +1,10 @@
 - [[Home]]
-- [[Design]]
-     - [User Stories & Acceptance](./Design#user-stories--acceptance)
-     - [Architecture & Components](./Design#architecture--components)
-     - [Data & Content](./Design#data--content)
-     - [Risks & Constraints](./Design#risks--constraints)
-- [Working Agreements](https://github.com/kazuma-naka/404-team-not-found/wiki/Working-Agreements)
-- [Project Update](https://github.com/kazuma-naka/404-team-not-found/wiki/Project-Update)
-- [[Proposal]] 
+- [Project Update Template — CSSD1161](./project-update.md)
+- [Working Agreements](./working-agreement.md)
+- design
+  - [Architecture](./design/Architecture.md)
+  - [Data content](./design/Data-content.md)
+  - [Risks and Constraints](./design/Risk-Constraints.md)
+  - [User Stories](./design/user-stories.md)
+- readme-histroy
+  - [404-team-not-found](./readme-histroy/README1.md)
