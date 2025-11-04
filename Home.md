@@ -3,7 +3,7 @@
 This page is auto-generated from `docs/`.
 
 ## Top-level
-- [[project-update|project-update]]
+- [[project-update|project-update]]
 - [[working-agreement|working-agreement]]
 
 ## design
@@ -13,5 +13,5 @@ This page is auto-generated from `docs/`.
 - [[design/user-stories|User Stories]]
 
 ## readme-history
-- [[readme-history/README1|README1]]
+- [[readme-history/README1|README1]]
 
