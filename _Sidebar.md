@@ -1,5 +1,5 @@
 - [[Home]]
-- [[project-update|project-update]]
+- [[project-update|project-update]]
 - [[working-agreement|working-agreement]]
 - design
   - [[design/Architecture|Architecture]]
@@ -7,4 +7,4 @@
   - [[design/Risk-Constraints|Risks and Constraints]]
   - [[design/user-stories|User Stories]]
 - readme-history
-  - [[readme-history/README1|README1]]
+  - [[readme-history/README1|README1]]
