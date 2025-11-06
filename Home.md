@@ -3,6 +3,7 @@
 This page is auto-generated from `docs/`.
 
 ## Top-level
+- [[project-update-week9|project-update-week9]]
 - [[project-update|project-update]]
 - [[working-agreement|working-agreement]]
 
